@@ -6,7 +6,7 @@ class ProductAdmin(admin.ModelAdmin):
     list_display = ('name','price','category','in_stock')
 
 class OrderAdmin(admin.ModelAdmin):
-    list_display = ('user','product_name','amount','status','carrier')
+    list_display = ('user','product_name','amount','status','carrier','tracking_number')
 
 class RefundRequestAdmin(admin.ModelAdmin):
     list_display = ('order','user','reason','status','created_at')
